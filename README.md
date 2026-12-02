@@ -36,7 +36,6 @@ menu:
 6 – Pesquisa de clientes por nome de cliente;
 //complementos escolhidos:
 -->7 – Exibição dos aniversariantes do mês;
--->8 – Filtro por letra inicial: implementar uma funcionalidade para exibir clientes cujo nome 
-começa com uma determinada letra;
+--> – proteçao contra duplicidade;
 -->  Segurança adicional: implementar um sistema simples de senha para acesso ao programa;
             
